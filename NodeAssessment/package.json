@@ -1,0 +1,23 @@
+{
+  "name": "node-assessment-policy-ingestion",
+  "version": "1.0.0",
+  "description": "Assessment project: ingest policy data into MongoDB with worker threads, provide search & aggregation APIs, CPU auto-restart, and message scheduler",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5",
+    "csv-parse": "^5.5.0",
+    "node-cron": "^3.0.3",
+    "pidusage": "^3.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
